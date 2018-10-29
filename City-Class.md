@@ -1,5 +1,5 @@
 # City Class
-To get an instance of ``city1`` of ``City`` you should:
+To get an instance ``city1`` of ``City`` you should:
 
 ```JavaScript
     import('\city.js');
