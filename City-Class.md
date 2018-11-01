@@ -25,5 +25,5 @@ The position of the city in the y axis.
 #### city.calculateDistanceTo(otherCity : _City_) : _Number_
 Returns the straight distance from ``city`` to ``otherCity``.
 
-#### city.equals(otherCity: _City_) : Bool
+#### city.equals(otherCity: _City_) : _Bool_
 Verify if two cities are the same. Unfortunaly, this method doesn't override the ``==`` operator.
