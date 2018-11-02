@@ -2,7 +2,7 @@
 To get an instance ``city1`` of ``City`` you should:
 
 ```JavaScript
-    import('\city.js');
+    import { City } from './city.js'
 
     let city1 = new City({id: 1, x: 123, y: 456});
 ```
