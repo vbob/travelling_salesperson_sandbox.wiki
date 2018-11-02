@@ -5,7 +5,7 @@ To get an instance ``snode`` of ``SNode`` you should:
     import { SNode } from './snode'
 
     let city = new City({id: 1, x: 1580, y:300})
-    let snode = new SNode(city, null, 0);
+    let snode = new SNode(city, undefined, 0, undefined);
 ```
 
 ***
@@ -19,6 +19,9 @@ Parent of the node.
 
 #### snode.pathCost : _Number_
 Cost of the node.
+
+#### snode.heuristics : _Number_
+The heuristic value of the node. 
 
 ***
 
