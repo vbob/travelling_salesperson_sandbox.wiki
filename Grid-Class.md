@@ -2,7 +2,7 @@
 To get an instance ``grid`` of ``Grid`` you should:
 
 ```JavaScript
-    import('\grid.js');
+    import { Grid } from './grid'
 
     let grid = new Grid({container: '#city_map_container'});
 ```
