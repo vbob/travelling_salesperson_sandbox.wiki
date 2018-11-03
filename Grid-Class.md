@@ -56,3 +56,12 @@ Updates ```city``` according to drag.
 
 #### grid.dragEnded(d: City): _Void_
 Ends ```city``` drag behavior.
+
+#### grid.drawDistances(d: City): _Void_
+Show the distance from ```d``` to all other cities.
+
+#### grid.drawConnection(c1: City, c2: City): _Void_
+Draw a dashed line between ```c1``` and ```c2```.
+
+#### grid.showDistance(d: City): _Void_ 
+Show the distance in ```d``` according to calculated in drawDistances.
