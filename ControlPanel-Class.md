@@ -13,10 +13,11 @@ To get an instance ``cpanel`` of ``ControlPanel`` you should:
         pauseButtonSelector: '#btn_pause',
         playButtonSelector: '#btn_start',
         saveButtonSelector: '#btn_save',
-        stopButtonSelector: '#btn_stop'
+        stopButtonSelector: '#btn_stop',
+        citiesQttySelector: '#num_cities'
     }
 
-let controlPanel = new ControlPanel(selectors)
+    let controlPanel = new ControlPanel(selectors)
 ```
 
 ***
@@ -30,6 +31,9 @@ Manager of the heuristics.
 
 #### cpanel.algorithmSelector: _HTMLSelector_
 Algorithm select menu DOM selector.
+
+#### cpanel.citiesQttySelector: _HTMLSelector_
+Cities Quantity input DOM selector.
 
 #### cpanel.heuristicsContainerSelector: _HTMLSelector_
 Heuristics menu container DOM selector.
@@ -85,3 +89,9 @@ Hides the heuristics menu.
 
 #### cpanel.showHeuristicsMenu(): _Void_
 Shows the heuristics menu.
+
+#### cpanel.createCities(): _Void_
+Create the cities when the page loads.
+
+#### cpanel.updateCitiesMap(): _Void_
+Draws or Delete cities according to cities quantity input.
